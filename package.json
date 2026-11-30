@@ -1,0 +1,1 @@
+{"description":"Rubik's Cube solver: my own two-phase (Kociemba) implementation for make.fun's rubiks-cube-solver-01 bounty.","engines":{"node":">=22"},"name":"rubiks-cube-solver","private":true,"type":"module","version":"1.0.0"}
